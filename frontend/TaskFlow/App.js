@@ -1,4 +1,5 @@
 // Feature 7: auto-save draft to localStorage
+// Feature 7: restore draft from localStorage on form load
 const draftKey  = 'taskflow_draft';
 const tasksKey  = 'taskflow_tasks';
 let currentStatusFilter   = 'all';
